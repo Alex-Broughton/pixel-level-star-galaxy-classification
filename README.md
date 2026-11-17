@@ -26,3 +26,5 @@ python python/monochromatic_qe.py u
 ```
 
 Values are not yet normalized across the focal plane; that code is still pending.
+
+`notebooks/superpixel_qe.ipynb` plots the detector 8 superpixel curves and compares them with the stored `transmission_sensor` curve from [obs_lsst_data](https://github.com/lsst/obs_lsst_data), expected to be cloned next to this repository. The amplifier comparison needs the LSST stack (`obs_lsst`).
