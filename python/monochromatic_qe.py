@@ -21,7 +21,7 @@ N_SCIENCE_DETECTORS = 189
 
 parser = argparse.ArgumentParser()
 parser.add_argument("scan", choices=COLLECTIONS)
-parser.add_argument("--repo", default="embargo")
+parser.add_argument("--repo", default="main")
 args = parser.parse_args()
 
 butler = Butler(args.repo)
