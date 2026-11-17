@@ -18,7 +18,7 @@ This project recovers sub-band spectral information from LSST broadband photomet
 
 ## Monochromatic QE curves
 
-`python/monochromatic_qe.py` reads the binned monochromatic flats (`cpMonochromaticFlatBinned`, DM-52142) for all LSSTCam science detectors and writes `data/monochromatic_qe_<scan>.parquet`, with superpixels `(detector, xd, yd)` as rows and wavelengths (nm) as columns. Run once per scan at S3DF with the LSST stack set up:
+`python/monochromatic_qe.py` reads the binned monochromatic flats (`cpMonochromaticFlatBinned`, DM-52142) for all LSSTCam science detectors and writes `data/monochromatic_qe_<scan>.parquet`, with superpixels `(detector, itl, xf, yf)` as rows (focal plane position in mm) and wavelengths (nm) as columns. Run once per scan at S3DF with the LSST stack set up:
 
 ```bash
 python python/monochromatic_qe.py none
