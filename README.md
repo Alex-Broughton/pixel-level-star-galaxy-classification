@@ -31,4 +31,6 @@ python python/monochromatic_qe.py u
 
 `notebooks/stellar_templates.ipynb` downloads BOSZ 2024 (R=500, Teff ≥ 3500 K, seven metallicities) and Koester DA white dwarf models (log g = 8, SVO) into `data/templates/`, combines them with the Pickles library in `~/data/spectra/pickles`, and writes `data/stellar_templates.parquet` (f_λ on a 1 nm grid from 300 to 1100 nm, indexed by library, name, Teff, log g, [M/H]).
 
+`notebooks/galaxy_templates.ipynb` downloads the Brown+14 atlas (MAST), the 31 COSMOS templates (LePhare), and the 12 EAZY FSPS QSF v3 templates into `data/templates/`, redshifts them over 0.02 ≤ z ≤ 2.98 (Δz = 0.02) with Madau (1995) IGM absorption, and writes `data/galaxy_templates.parquet` on the same grid as the stellar templates, indexed by library, name, z.
+
 `notebooks/superpixel_qe.ipynb` plots the detector 8 superpixel curves and compares them with the stored `transmission_sensor` curve from [obs_lsst_data](https://github.com/lsst/obs_lsst_data), expected to be cloned next to this repository. The amplifier comparison needs the LSST stack (`obs_lsst`).
