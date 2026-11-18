@@ -4,6 +4,9 @@ data/**
 plots/**
 !plots/.gitkeep
 
+.claude/loop/session.log
+.claude/loop/STATUS
+
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store

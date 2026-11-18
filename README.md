@@ -5,8 +5,8 @@ This project recovers sub-band spectral information from LSST broadband photomet
 ## Goals
 
 1. Produce u- and g-band slope estimates for the deep coadd object tables.
-2. Test star–galaxy separation using DP2 cross-matched with Euclid Q1 morphologies.
-3. Add in-band slope as a new feature for ML star–galaxy classifiers.
+2. Test star–galaxy separation in DP2 (COSMOS, with ECDFS as a g-band check) against HST, Euclid Q1, and Gaia labels.
+3. Define cuts in SED-shape space that improve star–galaxy separation, and show how they behave across object classes and galaxy redshift.
 4. Assess any benefit for photometric redshifts and color-based deblending.
 
 ## Layout
