@@ -25,6 +25,6 @@ python python/monochromatic_qe.py none
 python python/monochromatic_qe.py u
 ```
 
-Values are not yet normalized across the focal plane; that code is still pending.
+`notebooks/superpixel_qe_norm.ipynb` normalizes these curves across the focal plane and writes `data/relative_qe_<band>.parquet` for u (u filter scan, 350–400 nm) and g (unfiltered scan, 400–560 nm). Each wavelength is divided by its focal-plane median and each superpixel by its band mean, leaving the chromatic response only. Detector-edge, faint, and contaminated superpixels are masked.
 
 `notebooks/superpixel_qe.ipynb` plots the detector 8 superpixel curves and compares them with the stored `transmission_sensor` curve from [obs_lsst_data](https://github.com/lsst/obs_lsst_data), expected to be cloned next to this repository. The amplifier comparison needs the LSST stack (`obs_lsst`).
