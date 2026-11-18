@@ -29,4 +29,6 @@ python python/monochromatic_qe.py u
 
 `notebooks/passband_model.ipynb` builds per-superpixel passbands $S_{\rm std}(\lambda)[1+\delta(\lambda,x)]$ on a 1 nm grid and writes `data/passband_<band>.parquet` and `data/passband_std_<band>.parquet`. $S_{\rm std}$ is the [throughputs](https://github.com/lsst/throughputs) v1.9 `baseline/total_<band>.dat`, downloaded to `data/throughputs/`. The g band also folds in the per-detector Materion filter curves from obs_lsst_data. $\delta$ has zero photon-weighted mean over $S_{\rm std}$.
 
+`notebooks/stellar_templates.ipynb` downloads BOSZ 2024 (R=500, Teff ≥ 3500 K, seven metallicities) and Koester DA white dwarf models (log g = 8, SVO) into `data/templates/`, combines them with the Pickles library in `~/data/spectra/pickles`, and writes `data/stellar_templates.parquet` (f_λ on a 1 nm grid from 300 to 1100 nm, indexed by library, name, Teff, log g, [M/H]).
+
 `notebooks/superpixel_qe.ipynb` plots the detector 8 superpixel curves and compares them with the stored `transmission_sensor` curve from [obs_lsst_data](https://github.com/lsst/obs_lsst_data), expected to be cloned next to this repository. The amplifier comparison needs the LSST stack (`obs_lsst`).
