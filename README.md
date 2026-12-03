@@ -35,4 +35,10 @@ python python/monochromatic_qe.py u
 
 `notebooks/template_completeness.ipynb` runs on the Rubin Science Platform. It compares the weighted templates with DP2 COSMOS (tract 9813): color–color loci of point and extended sources; the best star, galaxy, and quasar fit (χ²) of every object in ugriz; zero-point offsets from the residuals of bright stars, with coverage recomputed after removing them; a fit at the known redshift for objects matched to DEIMOS 10k and zCOSMOS-bright (IRSA), and weighted template color distributions at 20 < i < 23. Upload the three template parquet files (stellar, galaxy, quasar), the two weight files, and `throughputs/total_{u,g,r,i,z}.dat` to `data/` first. It writes `data/template_completeness_dp2.parquet` (per-object fits and stellar residuals) and `data/template_specz_dp2.parquet` (fits at the spectroscopic redshift).
 
+## In-band slope model (Phase 2)
+
+`notebooks/slope_model.ipynb` derives the per-visit shift $\Delta m(x) \simeq -1.0857\,\beta\,D_1(x)$, where $\beta$ is the photon-weighted $f_\nu$ slope through the standard passband and $D_1(x)$ the slope sensitivity of each superpixel. It checks the linear model against exact shifts through 2000 sampled superpixel passbands and writes `data/stellar_slopes.parquet` and `data/galaxy_slopes.parquet` (true and recovered slopes, curvature, shift amplitudes, and model residuals per template) and `data/slope_sensitivity.parquet` ($D_1$ per superpixel).
+
+`notebooks/slope_separation.ipynb` plots the recovered slopes against color, temperature, redshift, and magnitude, finds the color cells where stars and galaxies mix and how well slopes separate them there, and forecasts the slope error against magnitude for given visit counts, single-visit depth, and 5 mmag calibration noise.
+
 `notebooks/superpixel_qe.ipynb` plots the detector 8 superpixel curves and compares them with the stored `transmission_sensor` curve from [obs_lsst_data](https://github.com/lsst/obs_lsst_data), expected to be cloned next to this repository. The amplifier comparison needs the LSST stack (`obs_lsst`).

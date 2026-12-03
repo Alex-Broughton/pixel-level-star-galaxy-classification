@@ -13,12 +13,12 @@
 - [x] Verify template completeness against DP2 color–color loci and spectroscopic samples.
 
 ## Phase 2: Motivation & Theory (Sections 2–3)
-- [ ] Derive the per-visit magnitude shift $\Delta m(x)$ as linear in in-band slope.
-- [ ] Quantify second-order (curvature) terms to justify the first-order slope approximation.
-- [ ] Compute synthetic u- and g-slopes for every template across the focal plane.
-- [ ] Plot u-slope and g-slope against colors, magnitude, spectral type, and redshift.
-- [ ] Identify color regions where stars and galaxies overlap but slopes separate.
-- [ ] Forecast slope S/N versus magnitude given visit counts and ~5 mmag calibration noise.
+- [x] Derive the per-visit magnitude shift $\Delta m(x)$ as linear in in-band slope.
+- [x] Quantify second-order (curvature) terms to justify the first-order slope approximation.
+- [x] Compute synthetic u- and g-slopes for every template across the focal plane.
+- [x] Plot u-slope and g-slope against colors, magnitude, spectral type, and redshift.
+- [x] Identify color regions where stars and galaxies overlap but slopes separate.
+- [x] Forecast slope S/N versus magnitude given visit counts and ~5 mmag calibration noise.
 
 ## Phase 3: Field Selection & Truth Labels (Section 4)
 - [ ] Confirm per-field depths, visit counts, and u/g coverage from RTN-115 tables.
