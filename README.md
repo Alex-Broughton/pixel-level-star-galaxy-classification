@@ -41,4 +41,10 @@ python python/monochromatic_qe.py u
 
 `notebooks/slope_separation.ipynb` plots the recovered slopes against color, temperature, redshift, and magnitude, finds the color cells where stars and galaxies mix and how well slopes separate them there, and forecasts the slope error against magnitude for given visit counts, single-visit depth, and 5 mmag calibration noise.
 
+## Fields and truth labels (Phase 3)
+
+`notebooks/truth_labels.ipynb` summarizes DP2 COSMOS, ECDFS, and EDFS depths and visit counts (RTN-115) with the slope reach they imply, and builds label catalogs in `data/labels/`: HST ACS `mu_class` in COSMOS (IRSA `acs_iphot_sep07`), Euclid DR1 deep-survey VIS point-like probability in ECDFS and EDFS (IRSA `euclid_dr1_mer_catalogue_deep_survey`), Gaia DR3 stars with significant parallax or proper motion moved to the DP2 epoch (IRSA `gaia_dr3_source`), and TRILEGAL star counts per field.
+
+`notebooks/dp2_truth_match.ipynb` runs on the RSP. It reads DP2 Object tables over each field, flags isolated objects (deblender flags, i blendedness < 0.05, no neighbor within 2″, clean pixels), matches the labels within 0.5″, and measures star-label purity against DP2 i from a color test calibrated on Gaia stars and on HST galaxies that DP2 calls point sources. Upload `data/labels/` along with the stellar and galaxy templates, galaxy weights, and throughputs. It writes `data/dp2_labels_<field>.parquet`.
+
 `notebooks/superpixel_qe.ipynb` plots the detector 8 superpixel curves and compares them with the stored `transmission_sensor` curve from [obs_lsst_data](https://github.com/lsst/obs_lsst_data), expected to be cloned next to this repository. The amplifier comparison needs the LSST stack (`obs_lsst`).

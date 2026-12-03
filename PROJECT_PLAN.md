@@ -21,8 +21,8 @@
 - [x] Forecast slope S/N versus magnitude given visit counts and ~5 mmag calibration noise.
 
 ## Phase 3: Field Selection & Truth Labels (Section 4)
-- [ ] Confirm per-field depths, visit counts, and u/g coverage from RTN-115 tables.
-- [ ] Adopt COSMOS as primary field, using HST-ACS morphology labels in its 1.7 deg² core.
+- [x] Confirm per-field depths, visit counts, and u/g coverage from RTN-115 tables.
+- [x] Adopt COSMOS as primary field, using HST-ACS morphology labels in its 1.7 deg² core.
 - [ ] Cross-match ECDFS and EDFS with Euclid Q1 (EDF-F, EDF-S) for g-band checks.
 - [ ] Supplement bright-star labels with Gaia DR3 parallaxes and proper motions.
 - [ ] Select isolated objects using blendedness, neighbor distance, and deblender flags.
