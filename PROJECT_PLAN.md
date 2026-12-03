@@ -10,7 +10,7 @@
 - [x] Build the passband model $S_{\rm std}(\lambda)[1+\delta(\lambda,x)]$ per superpixel and filter.
 - [x] Assemble stellar templates (Pickles, BOSZ) spanning type, metallicity, gravity, and white dwarfs.
 - [x] Assemble galaxy templates (Brown+14, COSMOS, FSPS) redshifted over $0<z<3$ with IGM absorption.
-- [ ] Verify template completeness against DP2 color–color loci and spectroscopic samples.
+- [x] Verify template completeness against DP2 color–color loci and spectroscopic samples.
 
 ## Phase 2: Motivation & Theory (Sections 2–3)
 - [ ] Derive the per-visit magnitude shift $\Delta m(x)$ as linear in in-band slope.
