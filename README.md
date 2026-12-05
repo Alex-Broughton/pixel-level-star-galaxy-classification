@@ -49,4 +49,8 @@ python python/monochromatic_qe.py u
 
 `notebooks/label_purity.ipynb` reads those tables locally and measures the isolated fraction, DP2 morphology (point-source purity and star completeness) against HST, label agreement with Gaia, and star-label purity from the color test calibrated on Gaia stars and on HST galaxies that DP2 calls point sources.
 
+## DP2 slope measurement (Phase 4)
+
+`notebooks/dp2_slopes.ipynb` runs on the RSP. For isolated COSMOS objects with i < 23 and an HST or Gaia label, it queries u and g single-visit PSF fluxes from `dp2.ForcedSource` by objectId, places each measurement on the focal plane with the visit WCS (`visit_summary`) and the LSSTCam geometry, looks up the slope sensitivity of the nearest superpixel, removes a gray offset per visit, and fits each object's in-band slope with 5 mmag of calibration noise per visit. It compares the measured slopes with the recovered slopes of each object's best-fit template (at the spectroscopic redshift where one exists), runs a null test with shuffled focal-plane positions, and writes `data/dp2_slopes_cosmos.parquet`. Upload `slope_sensitivity.parquet`, `stellar_slopes.parquet`, and `galaxy_slopes.parquet` first.
+
 `notebooks/superpixel_qe.ipynb` plots the detector 8 superpixel curves and compares them with the stored `transmission_sensor` curve from [obs_lsst_data](https://github.com/lsst/obs_lsst_data), expected to be cloned next to this repository. The amplifier comparison needs the LSST stack (`obs_lsst`).
