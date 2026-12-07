@@ -29,11 +29,11 @@
 - [ ] Measure the magnitude where each label source's purity drops below threshold.
 
 ## Phase 4: DP2 Slope Measurement & Validation (Section 4)
-- [ ] Extract forced single-visit photometry with focal-plane positions for selected objects.
-- [ ] Fit per-object u- and g-slopes from visit residuals against superpixel $\delta(\lambda,x)$.
-- [ ] Propagate calibration noise and visit-level systematics into slope uncertainties.
-- [ ] Assign best-fit templates to objects with spectroscopic redshifts (zCOSMOS, DEIMOS 10k).
-- [ ] Compare measured slopes with analytic template predictions for the spectroscopic sample.
+- [x] Extract forced single-visit photometry with focal-plane positions for selected objects.
+- [x] Fit per-object u- and g-slopes from visit residuals against superpixel $\delta(\lambda,x)$.
+- [x] Propagate calibration noise and visit-level systematics into slope uncertainties.
+- [x] Assign best-fit templates to objects with spectroscopic redshifts (zCOSMOS, DEIMOS 10k).
+- [x] Compare measured slopes with analytic template predictions for the spectroscopic sample.
 - [ ] Run null tests using shuffled focal-plane positions and flat-SED calibration stars.
 
 ## Phase 5: Results, Limitations & Paper (Sections 5–7)
