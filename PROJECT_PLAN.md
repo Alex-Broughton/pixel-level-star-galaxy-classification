@@ -26,7 +26,7 @@
 - [x] Cross-match ECDFS and EDFS with Euclid Q1 (EDF-F, EDF-S) for g-band checks.
 - [x] Supplement bright-star labels with Gaia DR3 parallaxes and proper motions.
 - [x] Select isolated objects using blendedness, neighbor distance, and deblender flags.
-- [ ] Measure the magnitude where each label source's purity drops below threshold.
+- [x] Measure the magnitude where each label source's purity drops below threshold.
 
 ## Phase 4: DP2 Slope Measurement & Validation (Section 4)
 - [x] Extract forced single-visit photometry with focal-plane positions for selected objects.
@@ -34,7 +34,7 @@
 - [x] Propagate calibration noise and visit-level systematics into slope uncertainties.
 - [x] Assign best-fit templates to objects with spectroscopic redshifts (zCOSMOS, DEIMOS 10k).
 - [x] Compare measured slopes with analytic template predictions for the spectroscopic sample.
-- [ ] Run null tests using shuffled focal-plane positions and flat-SED calibration stars.
+- [x] Run null tests using shuffled focal-plane positions and flat-SED calibration stars.
 
 ## Phase 5: Results, Limitations & Paper (Sections 5–7)
 - [x] Define S/G cuts in slope–color space and report purity and completeness.
