@@ -37,12 +37,12 @@
 - [ ] Run null tests using shuffled focal-plane positions and flat-SED calibration stars.
 
 ## Phase 5: Results, Limitations & Paper (Sections 5–7)
-- [ ] Define S/G cuts in slope–color space and report purity and completeness.
-- [ ] Break down performance by class: stellar types, white dwarfs, compact and extended galaxies.
-- [ ] Plot S/G separation versus galaxy redshift at fixed magnitude bins.
-- [ ] Quantify slope bias from sky-background SED and atmospheric extinction variation.
-- [ ] Outline single-visit limits, GCL member proper motions, and ML classifiers as future work.
-- [ ] Draft paper Sections 1–7 and commit all figure-producing notebooks.
+- [x] Define S/G cuts in slope–color space and report purity and completeness.
+- [x] Break down performance by class: stellar types, white dwarfs, compact and extended galaxies.
+- [x] Plot S/G separation versus galaxy redshift at fixed magnitude bins.
+- [x] Quantify slope bias from sky-background SED and atmospheric extinction variation.
+- [x] Outline single-visit limits, GCL member proper motions, and ML classifiers as future work.
+- [x] Draft paper Sections 1–7 and commit all figure-producing notebooks.
 
 ## Definition of Done
 - Slope-based cuts beat a color-only baseline in S/G purity and completeness against space-based truth.

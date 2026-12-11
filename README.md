@@ -55,4 +55,8 @@ python python/monochromatic_qe.py u
 
 `notebooks/dp2_slope_fits.ipynb` refits the slopes locally from the saved single-visit measurements (`data/dp2_forced_cosmos.parquet`, `data/dp2_visits_cosmos.parquet`). It compares the raw sensitivity map, smoothed maps, and an added airmass term by the gain of measured against predicted bright-star slopes; measures each object's lever arm and the excess per-visit scatter; and splits the sensitivity map into radial, sensor-type, per-detector, and within-detector parts with a separate gain for each.
 
+## Star–galaxy separation (Phase 5)
+
+`notebooks/slope_classification.ipynb` builds a calibrated sensitivity map (radial part kept, detector-scale part scaled by the gains in `data/detector_scale_gains.parquet`, which `dp2_slope_fits.ipynb` measures on the even-objectId half of the stars), corrects each visit for color-dependent extinction from the object's best-fit template, refits the slopes, and tests the calibration on the odd-objectId half. It then compares star selections by DP2 morphology, ugriz colors, and colors plus slopes against HST by magnitude, class, and COSMOS2020 photometric redshift, and estimates the extinction and sky-background slope biases (`data/throughputs/atmos_{10,15}_aerosol.dat`, `darksky.dat`). It writes `data/dp2_classification_cosmos.parquet`.
+
 `notebooks/superpixel_qe.ipynb` plots the detector 8 superpixel curves and compares them with the stored `transmission_sensor` curve from [obs_lsst_data](https://github.com/lsst/obs_lsst_data), expected to be cloned next to this repository. The amplifier comparison needs the LSST stack (`obs_lsst`).
